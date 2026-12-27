@@ -1,0 +1,30 @@
+PAGES TECHNICOPS : MODE D’EMPLOI
+
+1. Mettez en ligne tous les fichiers du dossier pages-completes/medias (vidéos et images),
+   par exemple dans votre dépôt GitHub « video », comme pour vos vidéos actuelles.
+2. Ouvrez atelier.html dans votre navigateur.
+   Indiquez vos URL, puis l’adresse du dossier des médias. Une seule saisie suffit pour les 48 pages.
+3. Le jour où vous publiez les textes juridiques, ouvrez « Réglages communs »
+   et choisissez « Mettre la date du jour ». Places et fin de l’accès anticipé sont déjà réglées (10 places, 1er mars 2027).
+4. Pour chaque page : « Copier le code », puis collez-le dans un bloc de code Metaforma, seul sur la page
+   (sans le menu ni le pied de page d’origine). Commencez par une page en brouillon pour vérifier le rendu.
+5. Formulaires : indiquez leur adresse d’envoi dans l’atelier, ou remplacez-les par un formulaire Metaforma.
+   L’emplacement est signalé dans le code par « FORMULAIRE ». Sans réglage, ils n’envoient rien.
+
+pages-completes              48 pages HTML à ouvrir d’un double-clic pour relire (adresses actuelles du site)
+blocs-metaforma              les mêmes 48 pages, prêtes à coller. Leurs médias doivent être réglés dans l’atelier.
+textes-juridiques           versions complètes à relire, et tableau des modifications, article par article.
+
+CGV, CGU, politique de confidentialité et mentions légales sont à publier le même jour.
+
+FILMS D’OBJETS ET ROSACES
+Les pièces (montre, feuille, sablier…) sont des films calculés à l’avance : fichiers piece-….mp4 du dossier medias,
+avec leur image fixe piece-….jpg. Ils se mettent en ligne comme vos autres vidéos. Pour en changer sur une page,
+remplacez le nom du fichier dans son code : cadran, mouvement, loupe, eclate, feuille, compteurs, sablier, balance,
+ecrin, volant, gyroscope, plume, anneaux, circuit.
+
+GOOGLE ET LES IA
+Titres-et-descriptions.txt donne le titre et la description de chaque page, à copier dans ses réglages Metaforma.
+Ils figurent aussi en tête de chaque bloc de code. Le balisage (entreprise, fondateur, offres et prix) est déjà dans le code
+et suit les adresses saisies dans l’atelier. Si un prix ou l’adresse du siège change, il faut le mettre à jour aussi.
+Les pages marquées « À exclure de Google » doivent l’être dans Metaforma.
